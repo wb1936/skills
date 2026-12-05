@@ -1,0 +1,6 @@
+node_modules/
+skills/*/config.json
+skills/*/routes.jsonl
+*.bak*
+.pi-smart-router/
+.stignore

@@ -1,0 +1,25 @@
+{
+  "setup": "2026-12-04",
+  "mode": "guided",
+  "family_order": ["codex", "claude", "gemini"],
+  "default_rank": 1,
+  "self_update": true,
+  "harnesses": {
+    "pi": {
+      "native_agent": "installed",
+      "providers": {
+        "codex": ["openai-codex", "openai"],
+        "claude": ["anthropic"],
+        "gemini": ["google"]
+      },
+      "clis": ["claude", "codex", "gemini"],
+      "cli_order": ["codex", "claude"]
+    },
+    "claude-code": {
+      "native_agent": "installed",
+      "providers": { "claude": ["anthropic"] },
+      "clis": ["claude", "codex"],
+      "cli_order": ["claude", "codex"]
+    }
+  }
+}
