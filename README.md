@@ -34,7 +34,7 @@ npm install
 npm test
 ```
 
-Tests live in `tests/<skill>/` and run offline.
+Tests live in `tests/<skill>/`: static document checks plus trace evals that score a recorded consultation. They run offline except the live checks (CLI `--help`, Pi loader), which skip when the binary or loader is absent.
 
 ## License
 
